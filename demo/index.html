@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#176b67">
+  <meta name="description" content="نموذج حجز تجريبي ببيانات وهمية فقط.">
+  <title>نموذج عيادة أسنان تجريبي</title>
+  <style>
+    :root{color-scheme:light;--ink:#17383a;--teal:#176b67;--teal-deep:#10504d;--coral:#e8947a;--paper:#f4f8f6;--card:#fff;--line:#d9e6e1;--muted:#5d7471;--bad:#a43c37;--good:#176b67}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.65}.demo-badge{position:sticky;top:0;z-index:10;display:flex;justify-content:center;padding:9px 12px;background:#e5f4ef;color:#125c57;border-bottom:1px solid #c4e3d8;font-weight:700;font-size:13px;text-align:center}.site-head{background:var(--card);border-bottom:1px solid var(--line)}.head-in{width:min(100% - 32px,980px);margin:auto;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{color:var(--ink);font-weight:800;text-decoration:none}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a{color:var(--teal-deep);text-decoration:none;font-size:13px;font-weight:700;padding:8px 10px;border-radius:9px}.nav a:hover{background:#e9f4f1}.wrap{width:min(100% - 32px,820px);margin:auto}.hero{padding:40px 0 26px}.eyebrow{color:var(--teal);font-size:13px;font-weight:700}.hero h1{font-size:clamp(29px,8vw,48px);line-height:1.25;margin:10px 0}.hero p{color:var(--muted);font-size:16px;margin:0;max-width:620px}.hero-mark{display:inline-block;color:var(--coral);font-size:18px;font-weight:800}.grid{display:grid;gap:18px;padding-bottom:46px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 14px 34px rgba(23,56,58,.06)}.card h2{font-size:22px;margin:0 0 6px}.sub{color:var(--muted);font-size:13.5px;margin:0 0 18px}.row{display:grid;gap:12px}.field{display:grid;gap:6px}.field label{font-size:13px;font-weight:700}.field input,.field select{width:100%;min-height:46px;border:1px solid #bfd2cc;border-radius:10px;background:#fff;padding:10px 12px;font:inherit;color:var(--ink)}.field input:focus,.field select:focus{outline:3px solid #b8e1d5;border-color:var(--teal)}.hint{font-size:12px;color:var(--muted)}.btn{border:0;border-radius:11px;background:var(--teal);color:white;font:inherit;font-weight:700;padding:12px 18px;min-height:46px;cursor:pointer}.btn:hover{background:var(--teal-deep)}.btn.secondary{background:#e7f1ed;color:var(--teal-deep)}.btn.danger{background:#fff0ed;color:var(--bad);border:1px solid #efc2b9;padding:8px 12px;min-height:38px}.status{min-height:24px;margin:8px 0 0;font-size:13px;font-weight:700}.status.ok{color:var(--good)}.status.error{color:var(--bad)}.tabs{display:flex;gap:8px;margin:20px 0 0}.tabs button{flex:1}.appointment{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.appointment:last-child{border-bottom:0}.appointment strong{display:block}.appointment small{display:block;color:var(--muted)}.empty{padding:18px;border:1px dashed #b9ccc5;border-radius:12px;color:var(--muted);text-align:center}.warning{margin-top:14px;padding:12px 14px;border-radius:12px;background:#fff7e7;color:#73571f;font-size:12.5px}.hidden{display:none!important}.foot{padding:20px 0 32px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+    @media(min-width:650px){.hero{padding:58px 0 36px}.grid{grid-template-columns:1fr 1fr;align-items:start}.card{padding:26px}.row.cols{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <div class="demo-badge">نموذج تجريبي — بيانات وهمية</div>
+  <header class="site-head"><div class="head-in"><a class="brand" href="../">د. سارة أحمد · عيادة أسنان</a><nav class="nav" aria-label="التنقل"><a href="#booking" data-screen="booking">الحجز</a><a href="#admin" data-screen="admin">لوحة الإدارة</a></nav></div></header>
+  <main class="wrap">
+    <section class="hero"><span class="eyebrow">عيادة أسنان نموذجية</span><h1>ابتسامتك تستاهل <span class="hero-mark">عناية.</span></h1><p>اختاري ميعادك أونلاين من غير مكالمة. الصفحة دي تجربة شكلية لعيادة خيالية، وكل البيانات فيها للتجربة فقط.</p></section>
+    <div class="tabs"><button class="btn" type="button" data-screen="booking">احجز ميعادًا</button><button class="btn secondary" type="button" data-screen="admin">لوحة الإدارة</button></div>
+    <section id="booking-screen" class="grid" aria-label="حجز موعد">
+      <article class="card" id="booking"><h2>احجزي كشف</h2><p class="sub">المواعيد من 10 صباحًا إلى 4 عصرًا، بفواصل نصف ساعة.</p>
+        <form id="booking-form" class="row">
+          <div class="field"><label for="patient-name">الاسم للتجربة</label><input id="patient-name" name="name" autocomplete="off" required maxlength="60" placeholder="اسم وهمي"></div>
+          <div class="field"><label for="patient-phone">رقم تواصل وهمي</label><input id="patient-phone" name="phone" type="tel" inputmode="tel" autocomplete="off" required maxlength="24" placeholder="000-000-0000"><span class="hint">اكتب بيانات وهمية فقط. لا تستخدم رقمًا حقيقيًا.</span></div>
+          <div class="row cols">
+            <div class="field"><label for="visit-date">اليوم</label><input id="visit-date" name="date" type="date" required></div>
+            <div class="field"><label for="visit-time">الميعاد</label><select id="visit-time" name="time" required><option value="">اختاري اليوم أولًا</option></select></div>
+          </div>
+          <button class="btn" type="submit">تأكيد الحجز التجريبي</button><p id="booking-status" class="status" role="status"></p>
+        </form>
+        <div class="warning">الحجوزات محفوظة محليًا في هذا المتصفح فقط، ولا تُرسل إلى أي خادم أو عيادة حقيقية.</div>
+      </article>
+      <article class="card"><h2>عن النموذج</h2><p class="sub">تجربة خيالية بالكامل، من غير أي دفع أو بيانات طبية.</p><ul><li>المواعيد بفواصل نصف ساعة.</li><li>كل موعد لا يمكن حجزه مرتين في هذا المتصفح.</li><li>لوحة الإدارة تعرض الحجوزات التجريبية وتسمح بإلغائها.</li></ul><div class="warning">كلمة مرور لوحة العرض: <strong>demo2026</strong>. كلمة مرور تجريبية فقط، وليست حماية لحساب حقيقي.</div></article>
+    </section>
+    <section id="admin-screen" class="hidden" aria-label="لوحة الإدارة">
+      <article class="card" id="admin"><h2>لوحة إدارة العيادة</h2><p class="sub">بيانات الحجز التجريبية المحفوظة في هذا المتصفح.</p>
+        <form id="login-form" class="row"><div class="field"><label for="admin-pass">كلمة مرور العرض</label><input id="admin-pass" type="password" autocomplete="off" required placeholder="demo2026"></div><button class="btn" type="submit">دخول للوحة</button><p id="login-status" class="status" role="status"></p></form>
+        <div id="admin-panel" class="hidden"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 0"><h3 style="margin:0">الحجوزات التجريبية</h3><button id="logout" class="btn secondary" type="button">خروج</button></div><div id="booking-list"></div></div>
+        <div class="warning">هذه لوحة عرض ببيانات وهمية فقط. لا تستخدمها لإدارة مواعيد حقيقية.</div>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap foot">نموذج تصميم خيالي. رقم تواصل وهمي للعرض: 000-000-0000. لا تستخدم بيانات حقيقية.</footer>
+  <script>
+    (() => {
+      const STORAGE_KEY = 'fictional-clinic-demo-bookings-v1';
+      const DEMO_PASSWORD = 'demo2026';
+      const slots = ['10:00','10:30','11:00','11:30','12:00','12:30','13:00','13:30','14:00','14:30','15:00','15:30'];
+      const dateInput = document.getElementById('visit-date');
+      const timeSelect = document.getElementById('visit-time');
+      const bookingForm = document.getElementById('booking-form');
+      const bookingStatus = document.getElementById('booking-status');
+      const loginForm = document.getElementById('login-form');
+      const loginStatus = document.getElementById('login-status');
+      const adminPanel = document.getElementById('admin-panel');
+      const bookingList = document.getElementById('booking-list');
+      let adminOpen = false;
+      const today = new Date();
+      const localDate = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      dateInput.min = localDate(today);
+      const tomorrow = new Date(today); tomorrow.setDate(tomorrow.getDate()+1); dateInput.value = localDate(tomorrow);
+      function getBookings(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]')}catch{return []}}
+      function setBookings(items){localStorage.setItem(STORAGE_KEY,JSON.stringify(items))}
+      function status(el,text,kind=''){el.textContent=text;el.className='status'+(kind?' '+kind:'')}
+      function refreshSlots(){
+        const chosenDate=dateInput.value;const booked=new Set(getBookings().filter(x=>x.date===chosenDate).map(x=>x.time));
+        timeSelect.replaceChildren();const first=document.createElement('option');first.value='';first.textContent='اختاري ميعادًا';timeSelect.append(first);
+        let open=0;for(const slot of slots){if(chosenDate===localDate(today)){const [h,m]=slot.split(':').map(Number);if(h<today.getHours()||(h===today.getHours()&&m<=today.getMinutes()))continue}const option=document.createElement('option');option.value=slot;option.textContent=booked.has(slot)?`${slot} — محجوز`:slot;option.disabled=booked.has(slot);timeSelect.append(option);if(!option.disabled)open++}
+        if(!open){const option=document.createElement('option');option.value='';option.textContent='لا توجد مواعيد متاحة في هذا اليوم';option.disabled=true;timeSelect.append(option)}
+      }
+      function renderBookings(){
+        const items=getBookings().sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));bookingList.replaceChildren();
+        if(!items.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='لا توجد حجوزات تجريبية حتى الآن.';bookingList.append(empty);return}
+        for(const item of items){const row=document.createElement('div');row.className='appointment';const text=document.createElement('div');const strong=document.createElement('strong');strong.textContent=`${item.date} · ${item.time}`;const small=document.createElement('small');small.textContent=`${item.name} · ${item.phone}`;text.append(strong,small);const cancel=document.createElement('button');cancel.className='btn danger';cancel.type='button';cancel.textContent='إلغاء';cancel.setAttribute('aria-label',`إلغاء حجز ${item.date} ${item.time}`);cancel.addEventListener('click',()=>{setBookings(getBookings().filter(x=>x.id!==item.id));refreshSlots();renderBookings()});row.append(text,cancel);bookingList.append(row)}
+      }
+      function showScreen(name){const isAdmin=name==='admin';document.getElementById('booking-screen').classList.toggle('hidden',isAdmin);document.getElementById('admin-screen').classList.toggle('hidden',!isAdmin);document.querySelectorAll('[data-screen]').forEach(el=>el.classList.toggle('secondary',el.dataset.screen===name&&el.tagName==='BUTTON'));if(isAdmin&&adminOpen){adminPanel.classList.remove('hidden');renderBookings()}window.scrollTo({top:0,behavior:'smooth'})}
+      document.querySelectorAll('[data-screen]').forEach(el=>el.addEventListener('click',()=>showScreen(el.dataset.screen)));
+      dateInput.addEventListener('change',refreshSlots);refreshSlots();
+      bookingForm.addEventListener('submit',event=>{event.preventDefault();const data=new FormData(bookingForm);const entry={id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),name:String(data.get('name')).trim(),phone:String(data.get('phone')).trim(),date:String(data.get('date')),time:String(data.get('time'))};const items=getBookings();if(items.some(x=>x.date===entry.date&&x.time===entry.time)){status(bookingStatus,'الميعاد اتحجز بالفعل. اختاري ميعادًا تانيًا.','error');refreshSlots();return}items.push(entry);setBookings(items);status(bookingStatus,`تم الحجز التجريبي يوم ${entry.date} الساعة ${entry.time}.`,'ok');bookingForm.reset();dateInput.value=localDate(tomorrow);refreshSlots()});
+      loginForm.addEventListener('submit',event=>{event.preventDefault();const pass=document.getElementById('admin-pass').value;if(pass!==DEMO_PASSWORD){status(loginStatus,'كلمة المرور غير صحيحة.','error');return}adminOpen=true;status(loginStatus,'تم فتح لوحة العرض.','ok');adminPanel.classList.remove('hidden');renderBookings()});
+      document.getElementById('logout').addEventListener('click',()=>{adminOpen=false;adminPanel.classList.add('hidden');loginForm.reset();status(loginStatus,'','');showScreen('booking')});
+    })();
+  </script>
+</body>
+</html>
