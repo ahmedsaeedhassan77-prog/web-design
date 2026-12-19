@@ -371,7 +371,9 @@ body { padding-bottom: 76px; }
   .hero .wrap { max-width: 1180px; }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(22px, 3vw, 36px); align-items: center; max-width: 850px; margin-inline: auto; }
   .hero h1 { font-size: clamp(36px, 3.6vw, 50px); }
-  .hero .lead { font-size: 17.5px; }
+  .hero-copy { text-align: center; }
+  .hero .lead { font-size: 17.5px; margin-inline: auto; }
+  .hero-cta { justify-content: center; }
   .hero-facts { grid-column: 1 / -1; margin-top: 10px; }
   .hero-facts li { font-size: 13.5px; gap: 9px; padding-inline-end: 20px; }
 .hero { padding-top: clamp(48px, 6vw, 76px); }
