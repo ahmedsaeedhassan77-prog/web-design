@@ -399,3 +399,26 @@ body { padding-bottom: 76px; }
 .demo-preview { position: relative; z-index: 1; padding: 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: rgba(255,255,255,.035); }
 .demo-copy .demo-summary { margin-top: 12px; font-size: 14.5px; color: #bdb8b0; line-height: 1.75; }
 .demo-preview .demo-list { margin-top: 0; }
+
+/* --- packages card block (#card) --- */
+#card .wrap { display: grid; gap: 22px; }
+#card .card-shot { margin-top: 0; max-width: 520px; }
+#card .card-shot img {
+  width: 100%; height: auto; display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 199, 107, .28);
+  box-shadow: 0 40px 90px -50px #000;
+}
+#card .btn { justify-self: start; }
+@media (min-width: 820px) {
+  #card .wrap {
+    grid-template-columns: 1fr 500px;
+    grid-template-areas: "head shot" "btn shot";
+    align-items: center;
+    column-gap: 56px;
+    row-gap: 0;
+  }
+  #card .section-head { grid-area: head; align-self: end; margin-top: 0; }
+  #card .card-shot { grid-area: shot; }
+  #card .btn { grid-area: btn; align-self: start; margin-top: 26px; }
+}
