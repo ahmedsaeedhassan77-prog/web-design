@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedsaeedhassan77-prog.github.io/web-design/sitemap.xml
